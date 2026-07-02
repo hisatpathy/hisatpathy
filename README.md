@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 👋 Hi, <br><br>🎓 Electronics and Communication Engineering (ECE) student passionate about **IoT, Embedded Systems, and Full-Stack Development**. I enjoy building innovative solutions that combine hardware and software to solve real-world problems.<br><br> 🚀 What I Work On<br><br>🌐 Full-Stack Web Development<br> 📡 Internet of Things (IoT) Projects<br> ☁️ Backend Development & APIs<br><br>🎯 Interests<br><br>Object-Oriented Programming (OOP) and Data Structures & Algorithms (DSA) in Java<br>Internet of Things (IoT) and Smart Automation Systems<br>Core ECE Subjects, including Digital Electronics, Communication Systems, Microprocessors, and VLSI Full-Stack Development and System Design<br>Open Source Collaboration and Continuous Learning<br><br>I am always eager to explore new technologies, strengthen my problem-solving skills, and build impactful projects that bridge the gap between electronics and software engineering.<br>
 
 
